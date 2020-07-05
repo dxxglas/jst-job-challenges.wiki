@@ -1,6 +1,6 @@
 # Play.s
 
-Projeto criado para descobrir quais os estilos musicais de uma playlist do Spotify.
+Projeto criado para descobrir quais os estilos musicais de playlist do Spotify.
 
 ## Mockup
 - [Figma](https://www.figma.com/file/joiwJktYAuBcskz19USIfo/MockUp-JST-JOB-CHALLENGES?node-id=3%3A4702)
