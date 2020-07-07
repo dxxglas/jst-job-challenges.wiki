@@ -7,7 +7,8 @@ Projeto criado para descobrir quais os estilos musicais de playlist do Spotify.
 
 ## API
 - [Documentação](https://developer.spotify.com/documentation/web-api/)
-- [Referência de Criação](https://medium.com/reprogramabr/consumindo-a-api-do-spotify-um-breve-passo-a-passo-fd210312fdd)
+- [Axios e QS]
+  - `qs`: A querystring parsing and stringifying library with some added security.
 
 
 
