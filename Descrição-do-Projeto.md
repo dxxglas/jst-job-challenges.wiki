@@ -8,6 +8,6 @@ Projeto criado para descobrir quais os estilos musicais de playlist do Spotify.
 ## API
 - [Documentação](https://developer.spotify.com/documentation/web-api/)
 - [Requisição via `client_credentials`](https://github.com/spotify/web-api-auth-examples)
-
+- [Modelo via Axios](https://gist.github.com/donstefani/70ef1069d4eab7f2339359526563aab2)
 
 
